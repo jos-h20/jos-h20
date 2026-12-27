@@ -8,4 +8,8 @@ It takes you from one minute of running to a full hour over 16 weeks. A voice co
 
 [See how I built it](https://github.com/jos-h20/uncouch-showcase), including the bug that made the coach go silent.
 
+## Flavor: the WordPress theme behind my website
+
+I built it with Claude Code, with no page builder and no build step. [See the code](https://github.com/jos-h20/flavor-theme), including the rules I wrote for Claude to follow, or [visit the site](https://kansomedia.com).
+
 **Find me:** [kansomedia.com](https://kansomedia.com) · [LinkedIn](https://www.linkedin.com/in/joshoverly)
